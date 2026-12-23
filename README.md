@@ -1,14 +1,22 @@
 # Hi, I'm Jeff Lipton
 
-**Cybersecurity Student | Network Security | Security Operations | Ethical Hacking**
+**Cybersecurity Student | CompTIA A+, Network+, Security+ | Security Operations & Identity and Access Management**
 
 ## About Me
 
-I am a cybersecurity student transitioning into the technology industry after 16 years in hospitality, including two years of restaurant management experience.
+I am a CompTIA-certified cybersecurity student pursuing an Associate of Applied Science in Cyber Security/Information Assurance at Ivy Tech Community College, with an expected graduation date of May 2027.
 
-My professional background has helped me develop strong communication, leadership, critical thinking, and problem-solving skills. I am now applying those skills to cybersecurity through academic coursework, hands-on labs, and independent technical projects.
+I am transitioning into the technology industry after 16 years in hospitality, including two years of restaurant management experience.
 
-My goal is to build a career in cybersecurity while continuously developing my technical knowledge and practical experience.
+My professional background has helped me develop strong communication, leadership, critical thinking, and problem-solving skills. I am now applying those skills through academic coursework, hands-on labs, and independent technical projects.
+
+My primary career interests are Security Operations (SOC) and Identity and Access Management (IAM).
+
+## Certifications
+
+- CompTIA A+ — May 2026
+- CompTIA Network+ — October 2026
+- CompTIA Security+ — December 2026
 
 ## Featured Projects
 
@@ -37,30 +45,40 @@ Additional projects will be added as I continue developing my cybersecurity port
 - Security monitoring fundamentals
 - Vulnerability assessment concepts
 - Encryption and authentication
-- Social engineering and phishing awareness
+- Identity and access management fundamentals
+
+### Systems & IT Support
+- Windows operating systems
+- Active Directory (lab experience)
+- Hardware and software troubleshooting
+- Virtualization
+- Linux command-line fundamentals
+- Python (beginner)
 
 ### Tools & Platforms
 - Wireshark
 - Cisco Packet Tracer
-- Windows
 - GitHub
 - TryHackMe
 - Hack The Box
 
 ## Currently Learning
 
-- Advanced network traffic analysis
-- Security operations and threat detection
-- Linux and command-line fundamentals
-- Ethical hacking and penetration testing
+- Network traffic analysis and investigation
+- Security monitoring and threat detection
+- Security Information and Event Management (SIEM)
+- Identity and access management
+- Active Directory administration
+- Authentication and access controls
 - Incident response methodologies
 
 ## Career Interests
 
-- Cybersecurity Analyst
 - Security Operations Center (SOC) Analyst
+- Identity and Access Management (IAM) Analyst
+- Cybersecurity Analyst
 - Network Security
-- Penetration Testing
+- IT Support and Administration
 
 ## Connect With Me
 
